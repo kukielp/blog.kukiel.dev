@@ -5,7 +5,7 @@ date:   2026-11-30 18:00:00 +1100
 categories: aws lambda cfml lucee snapstart cloudfront dynamodb
 ---
 
-Back in 2020 I wrote about [running CFML in AWS Lambda](/posts/CFML-Lucee-in-Lambda-with-APIGateway) using Fuseless. It worked, but it was fiddly. You compiled things, you packaged jars, and what ran in Lambda was not what ran on your laptop.
+Back in 2020 I wrote about [running CFML in AWS Lambda](/posts/CFML-Lucee-in-Lambda-with-APIGateway.html) using Fuseless. It worked, but it was fiddly. You compiled things, you packaged jars, and what ran in Lambda was not what ran on your laptop.
 
 I wanted to see how far that has come, so I had another go with Lucee 8. The short version: you can now take the stock Lucee Docker image, add one file from AWS, and run it in Lambda. Same image locally and in AWS. No fork of Lucee, no recompile.
 
